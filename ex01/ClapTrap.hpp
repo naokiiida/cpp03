@@ -1,3 +1,5 @@
+#ifndef CLAPTRAP_H
+# define CLAPTRAP_H
 #include <string>
 
 class ClapTrap
@@ -31,3 +33,4 @@ class ClapTrap
 	int _points_energy;
 	int _points_attack;
 };
+#endif

@@ -8,7 +8,7 @@ ClapTrap::ClapTrap(const std::string name): _name(name), _points_hit(10), _point
               << std::endl;
 }
 
-ClapTrap::ClapTrap(const std::string name, int hit_points, int energy_points, int attack_damage): _name(name), _points_hit(10), _points_energy(10), _points_attack(0)
+ClapTrap::ClapTrap(const std::string name, int hit_points, int energy_points, int attack_damage): _name(name), _points_hit(hit_points), _points_energy(energy_points), _points_attack(attack_damage)
 {
     std::cout << "ClapTrap " << _name << " constructed with " << _points_hit << " hit points, "
               << _points_energy << " energy points, " << _points_attack << " attack damage"

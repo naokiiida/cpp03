@@ -1,5 +1,5 @@
 NAME:=ClapTrap
-CC:=c++
+CXX:=c++
 SAN := -fsanitize=address -g
 CFLAGS := -Wall -Wextra -Werror -std=c++98
 ODIR=obj/
@@ -9,10 +9,10 @@ OBJS= $(SRCS:%.cpp=$(ODIR)%.o)
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	$(CC) $(CFLAGS) -o $(NAME) $^
+	$(CXX) $(CFLAGS) -o $(NAME) $^
 
 $(ODIR)%.o: %.cpp | $(ODIR)
-	$(CC) $(CFLAGS) -o $@ -c $<
+	$(CXX) $(CFLAGS) -o $@ -c $<
 
 $(ODIR):
 	mkdir $@
@@ -26,7 +26,7 @@ re: fclean
 	@make all
 
 leak: $(OBJS)
-	$(CC) $(CFLAGS) $(SAN) -o $(NAME) $^
+	$(CXX) $(CFLAGS) $(SAN) -o $(NAME) $^
 	ASAN_OPTIONS=detect_leaks=1 ./$(NAME)
 
 run: $(NAME)

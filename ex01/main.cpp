@@ -1,11 +1,11 @@
-#include "ClapTrap.hpp"
+#include "ScavTrap.hpp"
 #include <iostream>
 
 int main()
 {
     std::cout << "\n-- Creating ClapTrap instances --\n";
-    ClapTrap hero("Hero");
-    ClapTrap villain("Villain");
+    ScavTrap hero("Hero");
+    ScavTrap villain("Villain");
 
     std::cout << "\n-- Simple Attacks and Damage --\n";
     hero.attack("Villain");
@@ -30,6 +30,10 @@ int main()
     villain.takeDamage(20);
     villain.attack("Hero");
     villain.beRepaired(1);
+
+    std::cout << "\n-- ScavTrap Special Ability: Guard Gate --\n";
+    hero.guardGate();
+    villain.guardGate();
 
     std::cout << "\n-- End of Simulation --\n";
     return 0;
