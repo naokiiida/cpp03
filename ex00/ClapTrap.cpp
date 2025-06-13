@@ -46,9 +46,8 @@ void ClapTrap::beRepaired(unsigned int amount)
               << amount << " hit points!" << std::endl;
 }
 
-ClapTrap::ClapTrap(const ClapTrap& other)
+ClapTrap::ClapTrap(const ClapTrap& other) : _name(other._name), _points_hit(other._points_hit), _points_energy(other._points_energy), _points_attack(other._points_attack)
 {
-    *this = other;
     std::cout << "ClapTrap copy constructor called" << std::endl;
 }
 

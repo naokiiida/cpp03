@@ -35,6 +35,11 @@ int main()
     hero.guardGate();
     villain.guardGate();
 
+    std::cout << "\n-- Testing Copy Constructor with const member --\n";
+    ScavTrap copyHero(hero);
+    copyHero.attack("Villain (from copy)");
+    copyHero.guardGate();
+
     std::cout << "\n-- End of Simulation --\n";
     return 0;
 }
