@@ -22,8 +22,9 @@ int main()
 
     std::cout << "\n-- Exhausting Energy --\n";
     // Hero attacks until out of energy
-    for (int i = 0; i < 12; ++i)
+    for (int i = 0; i < 12; ++i) {
         hero.attack("Training Dummy");
+    }
 
     std::cout << "\n-- Taking Fatal Damage --\n";
     // Villain takes too much damage
